@@ -30,7 +30,7 @@
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
 />
 
-📊 Estatísticas do GitHub
+**'📊 Estatísticas do GitHub'**
 
 <div align="left">
 <img height="180em" src="https://github-readme-stats.vercel.app/api?username=matheuspradocamrgo1-dev&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br&hide_border=true"/>
